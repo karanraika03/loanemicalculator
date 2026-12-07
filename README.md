@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Loan EMI Calculator
 
 A responsive loan EMI calculator built with React, JavaScript, Vite and Tailwind CSS.
@@ -72,3 +73,6 @@ No environment variables are required.
 ## Notes
 
 This calculator provides an estimate using a standard monthly reducing-balance formula. Actual lender calculations may vary due to fees, taxes, insurance, disbursement dates and lender-specific rounding rules.
+=======
+# loanemicalculator
+>>>>>>> origin/main
