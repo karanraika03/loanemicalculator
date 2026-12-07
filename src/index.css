@@ -26,3 +26,31 @@ button, input { font: inherit; }
 .number-input::-webkit-outer-spin-button,
 .number-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .number-input { -moz-appearance: textfield; }
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.motion-card {
+  animation: card-enter 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.motion-d1 { animation-delay: 0.06s; }
+.motion-d2 { animation-delay: 0.16s; }
+.motion-d3 { animation-delay: 0.28s; }
+.motion-d4 { animation-delay: 0.4s; }
+.motion-d5 { animation-delay: 0.52s; }
+.motion-d6 { animation-delay: 0.64s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-card {
+    animation: none;
+  }
+}

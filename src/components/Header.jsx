@@ -2,7 +2,7 @@ import { Calculator, ShieldCheck } from 'lucide-react'
 
 export default function Header() {
   return (
-    <header className="border-b border-slate-200/80 bg-white/85">
+    <header className="motion-card border-b border-slate-200/80 bg-white/85">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <a href="#" className="flex items-center gap-3" aria-label="ClearPlan home">
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-600/20">

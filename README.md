@@ -1,78 +1,173 @@
-<<<<<<< HEAD
 # Loan EMI Calculator
 
-A responsive loan EMI calculator built with React, JavaScript, Vite and Tailwind CSS.
+A responsive Loan EMI Calculator built using **React.js, JavaScript, Vite, and Tailwind CSS**. It helps users calculate their monthly loan EMI, total interest payable, and total repayment amount based on the loan amount, annual interest rate, and loan tenure.
 
 ## Features
 
-- Calculate monthly EMI, total interest and total repayment.
-- Inputs for loan amount, annual interest rate and loan tenure.
-- Supports tenure in months or years.
-- Handles 0% interest rate.
-- Input validation with clear error messages.
-- Quick example presets.
-- Responsive layout for desktop, tablet and mobile.
-- No backend or external API required.
+- Calculate monthly loan EMI.
+- Calculate total interest payable.
+- Calculate total repayment amount.
+- Enter loan amount and annual interest rate.
+- Select loan tenure in months or years.
+- Input validation to prevent invalid values.
+- Handles 0% interest rate correctly.
+- Quick example presets for personal, car, and home loans.
+- Reset calculator inputs.
+- Responsive design for desktop, tablet, and mobile devices.
+- Reusable React components.
+- Separate utility function for EMI calculations.
 
-## Tech stack
+## Tech Stack
 
-- React 18
+- React.js
 - JavaScript (ES6+)
 - Vite
 - Tailwind CSS
-- Lucide React icons
+- Lucide React Icons
 
-## Getting started
+## Project Structure
 
-Requirements: Node.js 18 or newer and npm.
+```text
+loan-emi-calculator/
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Field.jsx
+│   │   └── ResultCard.jsx
+│   │
+│   ├── utils/
+│   │   └── emi.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── .gitignore
+└── README.md
+```
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/karanraika03/loanemicalculator.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd loanemicalculator
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL displayed in your terminal to use the application.
 
-## Production build
+## Build for Production
+
+To create an optimized production build:
 
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-The production files are generated in the `dist` folder.
+The production-ready files will be generated inside the `dist` folder.
 
-## EMI formula
+## EMI Calculation Formula
 
-For a monthly reducing-balance loan:
+The calculator uses the standard reducing balance EMI formula:
 
-`EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)`
+**EMI = [P × R × (1 + R)ⁿ] / [(1 + R)ⁿ − 1]**
 
 Where:
-- `P` = principal loan amount
-- `r` = monthly interest rate as a decimal (annual rate / 12 / 100)
-- `n` = total number of monthly instalments
 
-When the interest rate is 0%, EMI is `P / n`.
+- **P** = Principal Loan Amount
+- **R** = Monthly Interest Rate (Annual Interest Rate / 12 / 100)
+- **n** = Total Number of Monthly Installments
 
-Total interest = `(EMI × n) − P`  
-Total repayment = `EMI × n`
+For a 0% interest rate, EMI is calculated as:
 
-## Deployment on Vercel
+**EMI = Principal Loan Amount / Total Number of Months**
 
-1. Push this project to a public GitHub repository.
-2. Sign in to Vercel using GitHub.
-3. Select **Add New → Project** and import this repository.
-4. Keep Framework Preset as **Vite**.
-5. Set Build Command to `npm run build`.
-6. Set Output Directory to `dist`.
+## Example Calculation
+
+For example:
+
+- Loan Amount: ₹5,00,000
+- Annual Interest Rate: 10%
+- Loan Tenure: 5 Years (60 Months)
+
+The calculator estimates:
+
+- Monthly EMI: ₹10,624
+- Total Interest: ₹1,37,411
+- Total Repayment: ₹6,37,411
+
+*Values are rounded for display.*
+
+## Deployment
+
+This project can be deployed on platforms such as **Vercel**.
+
+### Vercel Deployment Steps
+
+1. Push the project to GitHub.
+2. Log in to [Vercel](https://vercel.com/).
+3. Import the GitHub repository.
+4. Select **Vite** as the framework preset.
+5. Set the build command:
+
+   ```bash
+   npm run build
+   ```
+
+6. Set the output directory:
+
+   ```text
+   dist
+   ```
+
 7. Click **Deploy**.
 
-No environment variables are required.
+## Live Demo
 
-## Notes
+Add your deployed Vercel URL here:
 
-This calculator provides an estimate using a standard monthly reducing-balance formula. Actual lender calculations may vary due to fees, taxes, insurance, disbursement dates and lender-specific rounding rules.
-=======
-# loanemicalculator
->>>>>>> origin/main
+[Loan EMI Calculator – Live Demo](https://loanemicalculator-one.vercel.app/)
+
+## GitHub Repository
+
+[https://github.com/karanraika03/loanemicalculator](https://github.com/karanraika03/loanemicalculator)
+
+## Note
+
+This calculator provides an estimated EMI based on the standard reducing balance method. Actual EMI amounts may vary depending on the lender's interest calculation method, processing fees, additional charges, and loan terms.
+
+---
+
+**Developed by Karanveer Raika**

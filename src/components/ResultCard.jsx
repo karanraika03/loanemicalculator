@@ -21,7 +21,7 @@ export default function ResultCard({ result, valid, principal }) {
     : 0
 
   return (
-    <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-blue-950 to-blue-800 p-6 text-white shadow-soft sm:p-8" aria-live="polite">
+    <section className="motion-card motion-d3 relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-blue-950 to-blue-800 p-6 text-white shadow-soft sm:p-8" aria-live="polite">
       <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full border-[35px] border-white/[0.04]" />
       <div className="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full bg-blue-400/10 blur-2xl" />
       <div className="relative">

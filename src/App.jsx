@@ -74,7 +74,7 @@ function App() {
       <Header />
 
       <main className="mx-auto max-w-6xl px-4 pb-12 pt-9 sm:px-6 sm:pt-14 lg:px-8">
-        <div className="mx-auto mb-9 max-w-2xl text-center">
+        <div className="motion-card motion-d1 mx-auto mb-9 max-w-2xl text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-3 py-1.5 text-xs font-bold text-blue-700 shadow-sm">
             <Sparkles size={14} /> PLAN YOUR LOAN WITH CONFIDENCE
           </div>
@@ -87,7 +87,7 @@ function App() {
         </div>
 
         <div className="grid items-start gap-6 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8">
-          <section className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-soft sm:p-8">
+          <section className="motion-card motion-d2 rounded-3xl border border-slate-200/80 bg-white p-5 shadow-soft sm:p-8">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <div className="flex items-center gap-2 text-slate-900">
@@ -147,7 +147,7 @@ function App() {
 
           <div className="space-y-5">
             <ResultCard result={result} valid={isValid} principal={principal} />
-            <div className="rounded-2xl border border-blue-100 bg-blue-50/80 p-4">
+            <div className="motion-card motion-d4 rounded-2xl border border-blue-100 bg-blue-50/80 p-4">
               <div className="flex gap-3">
                 <Info size={18} className="mt-0.5 shrink-0 text-blue-600" />
                 <div>
@@ -157,14 +157,14 @@ function App() {
                 </div>
               </div>
             </div>
-            <div className="flex items-start gap-2 px-1 text-[11px] leading-5 text-slate-400">
+            <div className="motion-card motion-d5 flex items-start gap-2 px-1 text-[11px] leading-5 text-slate-400">
               <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-emerald-500" />
               <p>Estimates are for guidance only. Actual loan terms may vary based on lender fees, taxes, insurance and applicable policies.</p>
             </div>
           </div>
         </div>
 
-        <footer className="mt-12 border-t border-slate-200 pt-6 text-center text-xs text-slate-400">
+        <footer className="motion-card motion-d6 mt-12 border-t border-slate-200 pt-6 text-center text-xs text-slate-400">
           <p>© {new Date().getFullYear()} ClearPlan. Built to make loan planning easier.</p>
           <p className="mt-1">A simple EMI estimate — clear, transparent and easy to understand.</p>
         </footer>
